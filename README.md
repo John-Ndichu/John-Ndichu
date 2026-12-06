@@ -9,7 +9,7 @@
 
 ## How I work
 
-I build web products end to end: the interface, the services behind it, the data, and the machine it all runs on. Most of my recent work is React and TypeScript on the front, with Spring Boot, Django, FastAPI or Laravel behind it, shipped with Docker, NGINX and CI. I graduated in 2025 with First Class Honours, hold the KCNA certification, and I'm looking for a team where I can ship real software and learn from strong engineers.
+I build web products end to end: the interface, the services behind it, the data, and the machine it all runs on. Most of my recent work is React and TypeScript on the front, with Spring Boot, Django, FastAPI or Laravel behind it, shipped with Docker, NGINX and CI.
 
 1. **Type the boundaries.** TypeScript end to end, with Zod schemas wherever data enters the app.
 2. **Automate the path to production.** GitHub Actions deploys, Docker images, and NGINX on Linux servers I set up myself.
