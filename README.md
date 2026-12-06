@@ -45,8 +45,3 @@ Projects I'd point a reviewer to.
 Client sites shipped at Apelisoltech in 2026: [inspirehub.co.ke](https://inspirehub.co.ke/), [inspiraxanalytics.co.ke](https://inspiraxanalytics.co.ke/), [rosewoodconsulting.co.ke](https://rosewoodconsulting.co.ke/) and [apelisoltech.co.ke](https://apelisoltech.co.ke/).
 
 Also here: [medchain](https://github.com/John-Ndichu/medchain), a blockchain-based health record management system; [itech-api](https://github.com/John-Ndichu/itech-api), a Laravel API; and [blog-springboot-restApi](https://github.com/John-Ndichu/blog-springboot-restApi), a Spring Boot REST API.
-
-## Contact
-
-- Email: [johnndichu104@gmail.com](mailto:johnndichu104@gmail.com)
-- LinkedIn: [john-ndichu](https://www.linkedin.com/in/john-ndichu-a25b89231)
