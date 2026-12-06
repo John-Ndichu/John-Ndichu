@@ -1,10 +1,6 @@
 <!-- Reading the raw README? Good. The hero is a plotted SVG (assets/hero.svg) and its generator lives in tools/hero. -->
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Engineering drawing of John Ndichu Kimani, Fullstack Software Engineer, with an exploded four-layer stack and an open-to-work stamp." width="100%">
-</p>
-
-<p align="center">
   <a href="mailto:johnndichu104@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-johnndichu104%40gmail.com-ff5a4f?style=flat-square&labelColor=0b2c5f&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/john-ndichu-a25b89231"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-john--ndichu-0a66c2?style=flat-square&labelColor=0b2c5f&logo=linkedin&logoColor=white"></a>
   <img alt="KCNA certified" src="https://img.shields.io/badge/KCNA-certified-7fb2ff?style=flat-square&labelColor=0b2c5f&logo=kubernetes&logoColor=white">
@@ -50,65 +46,7 @@ Client sites shipped at Apelisoltech in 2026: [inspirehub.co.ke](https://inspire
 
 Also here: [medchain](https://github.com/John-Ndichu/medchain), a blockchain-based health record management system; [itech-api](https://github.com/John-Ndichu/itech-api), a Laravel API; and [blog-springboot-restApi](https://github.com/John-Ndichu/blog-springboot-restApi), a Spring Boot REST API.
 
-## Revision history
-
-| Rev | Role | Where | When |
-| :-: | :-- | :-- | :-- |
-| D | Frontend Developer | Apelisoltech Ltd | Feb to Jul 2026 |
-| C | Software Engineer Intern | Bashmura Project | May to Nov 2025 |
-| B | Web Development Bootcamp | eMobilis Mobile Technology Institute | Oct to Dec 2024 |
-| A | Fullstack Web Developer Intern | Teach2Give | May to Jul 2024 |
-| 0 | BSc Applied Computer Science, First Class Honours | Chuka University | 2021 to Nov 2025 |
-
-<details>
-<summary>What changed in each revision</summary>
-
-**Rev D, Apelisoltech Ltd.**
-- Built client websites with React, Vite, TanStack Query and Router, TypeScript, Zod and Zustand.
-- Wired up service API integrations and implemented search engine optimization.
-- Automated deployment with GitHub Actions to a shared cPanel host.
-
-**Rev C, Bashmura Project.**
-- Built and deployed the company website with React, TypeScript and Tailwind CSS.
-- Built a Django REST API on PostgreSQL for internal CRM operations, and a Next.js admin dashboard for real-time operational insights.
-- Deployed, configured and maintained Linux cloud servers, including NGINX over SSH, and resolved deployment, server and performance issues.
-- Worked with senior engineers on reliability and scalability.
-
-**Rev B, eMobilis.**
-- A 2.5-month intensive on Python, Django and Bootstrap: dynamic web apps, responsive interfaces and team projects on real-world briefs.
-
-**Rev A, Teach2Give.**
-- Built responsive interfaces, took part in code reviews, and supported and trained fellow interns.
-- Tested with Jasmine, Jest and k6, and delivered weekly assessment projects under tight deadlines.
-- Stack: JavaScript and TypeScript, Node.js and Express, Angular, SQL Server and PostgreSQL with Prisma, Azure.
-
-**Rev 0, Chuka University.**
-- Coursework in software engineering principles, data structures and algorithms, operating systems, database systems, networking and web development.
-- Active GDG member: hackathons and tech events with Africa's Talking and Atlassian Community Meru.
-- Certifications: Kubernetes and Cloud Native Associate (KCNA) and Jira Work Management.
-
-</details>
-
-## Telemetry
-
-<img src="assets/telemetry.svg" alt="Telemetry card with public repository and contribution counts, languages by size and a weekly contribution trace." width="100%">
-
-<sub>Redrawn every day by a [workflow](.github/workflows/telemetry.yml) that runs [`scripts/profile-assets.ts`](scripts/profile-assets.ts) against the GitHub API.</sub>
-
 ## Contact
-
-Open to software engineering roles, hybrid or in-office, and available to start immediately.
 
 - Email: [johnndichu104@gmail.com](mailto:johnndichu104@gmail.com)
 - LinkedIn: [john-ndichu](https://www.linkedin.com/in/john-ndichu-a25b89231)
-- GitHub: you are here
-
-<details>
-<summary>How this profile is built</summary>
-
-- `assets/hero.svg` is plotted by [`tools/hero/hero.py`](tools/hero/hero.py) (Python, fontTools and the Hershey fonts). Edit its `CONFIG` block and re-run it to change the text or remove the stamp.
-- `assets/telemetry.svg` is drawn by [`scripts/profile-assets.ts`](scripts/profile-assets.ts) (TypeScript, run with bun) and committed by the workflow in [`.github/workflows`](.github/workflows/telemetry.yml).
-- The lettering is converted to outlines, so both sheets look the same on every machine. The animation is CSS only, plays once, and respects reduced-motion settings.
-- Fonts: Barlow Semi Condensed (SIL Open Font License 1.1) and the public domain Hershey Futura Light.
-
-</details>
