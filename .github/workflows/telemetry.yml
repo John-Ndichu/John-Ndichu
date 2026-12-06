@@ -1,0 +1,50 @@
+name: Refresh telemetry
+
+# Redraws assets/telemetry.svg from the GitHub API and commits it when it changed.
+# Runs daily, on demand (Actions tab, then "Run workflow"), and when the script itself changes.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/telemetry.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telemetry
+  cancel-in-progress: true
+
+jobs:
+  telemetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Draw the telemetry card
+        run: bun scripts/profile-assets.ts --out assets/telemetry.svg
+        env:
+          GH_LOGIN: ${{ github.repository_owner }}
+          # Optional: add a classic token with the read:user scope as a repository secret named
+          # PROFILE_TOKEN to include your private contribution counts. Without it, the built-in
+          # token is used and only public activity is drawn.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit the card if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg
+          if git diff --cached --quiet; then
+            echo "Telemetry card is already up to date."
+          else
+            git commit -m "chore(telemetry): refresh card [skip ci]"
+            git push || (git pull --rebase && git push)
+          fi
